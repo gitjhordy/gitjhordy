@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc" style="--phase:0s">
+  <title id="title">Luis (@gitjhordy) — QA Automation Engineer · Analista QA</title>
+  <desc id="desc">Luis, @gitjhordy. QA Automation Engineer · Analista QA. Convierto riesgos en pruebas repetibles, evidencia útil y entregas más confiables.</desc>
+  <style>
+    text{font-variant-ligatures:none}
+    @media (prefers-reduced-motion:no-preference){
+      .rise{transform-box:fill-box;transform-origin:center;animation:rise 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-in-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+    }
+    @keyframes rise{0%,88%,100%{opacity:.25;transform:translateY(5px)}5%,82%{opacity:1;transform:none}}
+    @keyframes pulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1)}}
+    @keyframes draw{0%,88%,100%{stroke-dashoffset:420}12%,82%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F6E8C"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="418" rx="22" fill="#0D1B2A" stroke="#24455F" stroke-width="2"/>
+
+    <rect x="1" y="1" width="1278" height="8" rx="4" fill="url(#accent)"/>
+    <g class="pulse"><rect x="102" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="114" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="126" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="138" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="150" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="162" y="45" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="90" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="102" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="114" y="57" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="57" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="57" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="162" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="174" y="57" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="69" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="69" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="90" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="69" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="69" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="186" y="69" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="81" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="81" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="81" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="81" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="198" y="81" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="42" y="93" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="93" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="78" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="93" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="198" y="93" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="210" y="93" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="42" y="105" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="105" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="78" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="105" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="198" y="105" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="210" y="105" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="42" y="117" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="117" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="78" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="117" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="162" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="117" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="198" y="117" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="210" y="117" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="42" y="129" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="129" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="78" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="129" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="150" y="129" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="162" y="129" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="174" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="129" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="198" y="129" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="210" y="129" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="42" y="141" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="141" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="78" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="141" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="138" y="141" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="150" y="141" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="162" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="141" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="198" y="141" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="210" y="141" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="153" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="153" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="153" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="126" y="153" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="138" y="153" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="150" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="153" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="153" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="198" y="153" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="54" y="165" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="165" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="165" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="114" y="165" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="126" y="165" width="10" height="10" rx="1.6" fill="#22C55E"/>
+<rect x="138" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="165" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="186" y="165" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="198" y="165" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="66" y="177" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="90" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="177" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="177" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="186" y="177" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="78" y="189" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="90" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="102" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="114" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="162" y="189" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="174" y="189" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="90" y="201" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="102" y="201" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="114" y="201" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="126" y="201" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="201" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="150" y="201" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="162" y="201" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="102" y="213" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="114" y="213" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="126" y="213" width="10" height="10" rx="1.6" fill="#1F6E8C"/>
+<rect x="138" y="213" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="150" y="213" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="114" y="225" width="10" height="10" rx="1.6" fill="#22D3EE"/>
+<rect x="126" y="225" width="10" height="10" rx="1.6" fill="#22D3EE"/></g>
+    <text x="285" y="66" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="1" opacity="1">QA PROFILE // @gitjhordy</text>
+    <text x="285" y="139" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="58" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">Luis</text>
+    <text x="285" y="183" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="24" font-weight="600" fill="#22C55E" text-anchor="start" letter-spacing="0" opacity="1">QA Automation Engineer · Analista QA</text>
+    <text x="285" y="232" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="17" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Convierto riesgos en pruebas repetibles, evidencia útil y</text>
+<text x="285" y="259" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="17" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">entregas más confiables.</text>
+    <rect x="285" y="300" width="356" height="40" rx="9" fill="#11263A" stroke="#24455F" stroke-width="1" opacity="1"/>
+    <circle cx="306" cy="320" r="6" fill="#22C55E" class="pulse"/>
+    <text x="323" y="326" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">building reliable test systems</text>
+    <rect x="870" y="50" width="350" height="300" rx="16" fill="#07111F" stroke="#24455F" stroke-width="1" opacity="1"/>
+    <text x="904" y="83" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#22C55E" text-anchor="start" letter-spacing="0" opacity="1">qa-terminal</text>
+    <g class="rise" style="--delay:0.00s"><text x="904" y="112" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">$ profile --role</text><text x="904" y="137" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">QA Automation Engineer · Analista …</text></g>
+<g class="rise" style="--delay:0.12s"><text x="904" y="170" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">$ strategy</text><text x="904" y="195" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">plan → automate → execute</text></g>
+<g class="rise" style="--delay:0.24s"><text x="904" y="228" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">$ feedback</text><text x="904" y="253" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">evidence → inspect → improve</text></g>
+<g class="rise" style="--delay:0.36s"><text x="904" y="286" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">$ status</text><text x="904" y="311" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">building reliable test systems</text></g>
+    <path class="draw" d="M285 373 H1218" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

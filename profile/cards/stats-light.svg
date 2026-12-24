@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="405" viewBox="0 0 630 405" role="img" aria-labelledby="title desc" style="--phase:2.8s">
+  <title id="title">Public GitHub statistics</title>
+  <desc id="desc">11 contributions, 15 repositories, 44 highlighted tests, 2 verified projects and 0 stars.</desc>
+  <style>
+    text{font-variant-ligatures:none}
+    @media (prefers-reduced-motion:no-preference){
+      .rise{transform-box:fill-box;transform-origin:center;animation:rise 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-in-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+    }
+    @keyframes rise{0%,88%,100%{opacity:.25;transform:translateY(5px)}5%,82%{opacity:1;transform:none}}
+    @keyframes pulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1)}}
+    @keyframes draw{0%,88%,100%{stroke-dashoffset:420}12%,82%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F6E8C"/>
+      <stop offset="55%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#147A3A"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="628" height="403" rx="22" fill="#FFFFFF" stroke="#B8CDD8" stroke-width="2"/>
+
+    <rect x="38" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="45" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="38" y="43" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="43" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="38" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="45" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="59" y="50" width="6" height="6" rx="1" fill="#147A3A"/>
+<rect x="52" y="57" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="59" y="57" width="6" height="6" rx="1" fill="#147A3A"/>
+<text class="rise" x="82" y="61" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">GitHub stats</text>
+<text x="592" y="59" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#526173" text-anchor="end" letter-spacing="0" opacity="1">$ public metrics</text>
+
+      <rect class="rise" style="--delay:0.00s" x="62" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.02s" x="78" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.04s" x="94" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.03s" x="62" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+<rect class="rise" style="--delay:0.05s" x="78" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+<rect class="rise" style="--delay:0.07s" x="94" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+<rect class="rise" style="--delay:0.06s" x="62" y="268" width="12" height="12" rx="2" fill="#0E7490" opacity="0.59"/>
+<rect class="rise" style="--delay:0.08s" x="78" y="268" width="12" height="12" rx="2" fill="#0E7490" opacity="0.59"/>
+<rect class="rise" style="--delay:0.10s" x="94" y="268" width="12" height="12" rx="2" fill="#0E7490" opacity="0.59"/>
+<rect class="rise" style="--delay:0.09s" x="62" y="252" width="12" height="12" rx="2" fill="#0E7490" opacity="0.645"/>
+<rect class="rise" style="--delay:0.11s" x="78" y="252" width="12" height="12" rx="2" fill="#0E7490" opacity="0.645"/>
+<rect class="rise" style="--delay:0.13s" x="94" y="252" width="12" height="12" rx="2" fill="#0E7490" opacity="0.645"/>
+      <text x="79" y="115" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="middle" letter-spacing="0" opacity="1">11</text>
+      <text x="79" y="360" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#526173" text-anchor="middle" letter-spacing="0" opacity="1">Contrib.</text>
+
+
+      <rect class="rise" style="--delay:0.00s" x="184" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+<rect class="rise" style="--delay:0.02s" x="200" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+<rect class="rise" style="--delay:0.04s" x="216" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+<rect class="rise" style="--delay:0.03s" x="184" y="284" width="12" height="12" rx="2" fill="#147A3A" opacity="0.535"/>
+<rect class="rise" style="--delay:0.05s" x="200" y="284" width="12" height="12" rx="2" fill="#147A3A" opacity="0.535"/>
+<rect class="rise" style="--delay:0.07s" x="216" y="284" width="12" height="12" rx="2" fill="#147A3A" opacity="0.535"/>
+<rect class="rise" style="--delay:0.06s" x="184" y="268" width="12" height="12" rx="2" fill="#147A3A" opacity="0.59"/>
+<rect class="rise" style="--delay:0.08s" x="200" y="268" width="12" height="12" rx="2" fill="#147A3A" opacity="0.59"/>
+<rect class="rise" style="--delay:0.10s" x="216" y="268" width="12" height="12" rx="2" fill="#147A3A" opacity="0.59"/>
+<rect class="rise" style="--delay:0.09s" x="184" y="252" width="12" height="12" rx="2" fill="#147A3A" opacity="0.645"/>
+<rect class="rise" style="--delay:0.11s" x="200" y="252" width="12" height="12" rx="2" fill="#147A3A" opacity="0.645"/>
+<rect class="rise" style="--delay:0.13s" x="216" y="252" width="12" height="12" rx="2" fill="#147A3A" opacity="0.645"/>
+      <text x="201" y="115" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="middle" letter-spacing="0" opacity="1">15</text>
+      <text x="201" y="360" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#526173" text-anchor="middle" letter-spacing="0" opacity="1">Repos</text>
+
+
+      <rect class="rise" style="--delay:0.00s" x="306" y="300" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.48"/>
+<rect class="rise" style="--delay:0.02s" x="322" y="300" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.48"/>
+<rect class="rise" style="--delay:0.04s" x="338" y="300" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.48"/>
+<rect class="rise" style="--delay:0.03s" x="306" y="284" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.535"/>
+<rect class="rise" style="--delay:0.05s" x="322" y="284" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.535"/>
+<rect class="rise" style="--delay:0.07s" x="338" y="284" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.535"/>
+<rect class="rise" style="--delay:0.06s" x="306" y="268" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.59"/>
+<rect class="rise" style="--delay:0.08s" x="322" y="268" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.59"/>
+<rect class="rise" style="--delay:0.10s" x="338" y="268" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.59"/>
+<rect class="rise" style="--delay:0.09s" x="306" y="252" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.645"/>
+<rect class="rise" style="--delay:0.11s" x="322" y="252" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.645"/>
+<rect class="rise" style="--delay:0.13s" x="338" y="252" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.645"/>
+<rect class="rise" style="--delay:0.12s" x="306" y="236" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.7"/>
+<rect class="rise" style="--delay:0.14s" x="322" y="236" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.7"/>
+<rect class="rise" style="--delay:0.16s" x="338" y="236" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.7"/>
+<rect class="rise" style="--delay:0.15s" x="306" y="220" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.755"/>
+<rect class="rise" style="--delay:0.17s" x="322" y="220" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.755"/>
+<rect class="rise" style="--delay:0.19s" x="338" y="220" width="12" height="12" rx="2" fill="#1F6E8C" opacity="0.755"/>
+      <text x="323" y="115" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="middle" letter-spacing="0" opacity="1">44</text>
+      <text x="323" y="360" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#526173" text-anchor="middle" letter-spacing="0" opacity="1">Tests</text>
+
+
+      <rect class="rise" style="--delay:0.00s" x="428" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.02s" x="444" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.04s" x="460" y="300" width="12" height="12" rx="2" fill="#0E7490" opacity="0.48"/>
+<rect class="rise" style="--delay:0.03s" x="428" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+<rect class="rise" style="--delay:0.05s" x="444" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+<rect class="rise" style="--delay:0.07s" x="460" y="284" width="12" height="12" rx="2" fill="#0E7490" opacity="0.535"/>
+      <text x="445" y="115" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+      <text x="445" y="360" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#526173" text-anchor="middle" letter-spacing="0" opacity="1">Projects</text>
+
+
+      <rect class="rise" style="--delay:0.00s" x="550" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+<rect class="rise" style="--delay:0.02s" x="566" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+<rect class="rise" style="--delay:0.04s" x="582" y="300" width="12" height="12" rx="2" fill="#147A3A" opacity="0.48"/>
+      <text x="567" y="115" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="middle" letter-spacing="0" opacity="1">0</text>
+      <text x="567" y="360" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#526173" text-anchor="middle" letter-spacing="0" opacity="1">Stars</text>
+
+
+</svg>

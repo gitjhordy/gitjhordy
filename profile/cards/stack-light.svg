@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc" style="--phase:2.1s">
+  <title id="title">QA automation toolbox</title>
+  <desc id="desc">Automation: Selenium, Cypress, Appium, Cucumber, Gherkin, BDD, TDD. API Testing: REST, Postman, Swagger, SoapUI, Bruno. Performance: JMeter, K6, Grafana, Jaeger. Data &amp; ETL: SQL Server, PostgreSQL, MongoDB, Databricks, Azure Data Factory, OpenMetadata, Power BI. Security QA: OWASP Top 10, SAST, DAST, SonarQube. Delivery: Azure DevOps, Git, GitLab, OpenShift, CI/CD, Jira, Scrum</desc>
+  <style>
+    text{font-variant-ligatures:none}
+    @media (prefers-reduced-motion:no-preference){
+      .rise{transform-box:fill-box;transform-origin:center;animation:rise 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-in-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+    }
+    @keyframes rise{0%,88%,100%{opacity:.25;transform:translateY(5px)}5%,82%{opacity:1;transform:none}}
+    @keyframes pulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1)}}
+    @keyframes draw{0%,88%,100%{stroke-dashoffset:420}12%,82%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F6E8C"/>
+      <stop offset="55%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#147A3A"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="338" rx="22" fill="#FFFFFF" stroke="#B8CDD8" stroke-width="2"/>
+
+    <rect x="38" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="45" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="36" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="38" y="43" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="43" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="38" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="45" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="52" y="50" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="59" y="50" width="6" height="6" rx="1" fill="#147A3A"/>
+<rect x="52" y="57" width="6" height="6" rx="1" fill="#0E7490"/>
+<rect x="59" y="57" width="6" height="6" rx="1" fill="#147A3A"/>
+<text class="rise" x="82" y="61" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">QA toolbox</text>
+<text x="1242" y="59" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#526173" text-anchor="end" letter-spacing="0" opacity="1">$ tools --grouped</text>
+
+      <g class="rise" style="--delay:0.00s">
+        <rect x="38" y="86" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="38" y="86" width="5" height="101" rx="2.5" fill="#0E7490"/>
+        <text x="62" y="117" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#0E7490" text-anchor="start" letter-spacing="0.8" opacity="1">AUTOMATION</text>
+        <text x="62" y="146" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">Selenium · Cypress · Appium · Cucumber ·</text>
+<text x="62" y="166" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">Gherkin · BDD · TDD</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.08s">
+        <rect x="452" y="86" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="452" y="86" width="5" height="101" rx="2.5" fill="#147A3A"/>
+        <text x="476" y="117" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#147A3A" text-anchor="start" letter-spacing="0.8" opacity="1">API TESTING</text>
+        <text x="476" y="146" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">REST · Postman · Swagger · SoapUI · Bruno</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.16s">
+        <rect x="866" y="86" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="866" y="86" width="5" height="101" rx="2.5" fill="#1F6E8C"/>
+        <text x="890" y="117" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#1F6E8C" text-anchor="start" letter-spacing="0.8" opacity="1">PERFORMANCE</text>
+        <text x="890" y="146" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">JMeter · K6 · Grafana · Jaeger</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.24s">
+        <rect x="38" y="205" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="38" y="205" width="5" height="101" rx="2.5" fill="#0E7490"/>
+        <text x="62" y="236" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#0E7490" text-anchor="start" letter-spacing="0.8" opacity="1">DATA &amp; ETL</text>
+        <text x="62" y="265" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">SQL Server · PostgreSQL · MongoDB · Databricks</text>
+<text x="62" y="285" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">· Azure Data Factory · OpenMetadata · Power BI</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.32s">
+        <rect x="452" y="205" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="452" y="205" width="5" height="101" rx="2.5" fill="#147A3A"/>
+        <text x="476" y="236" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#147A3A" text-anchor="start" letter-spacing="0.8" opacity="1">SECURITY QA</text>
+        <text x="476" y="265" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">OWASP Top 10 · SAST · DAST · SonarQube</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.40s">
+        <rect x="866" y="205" width="382" height="101" rx="14" fill="#EAF4F8" stroke="#B8CDD8" stroke-width="1.2" opacity="1"/>
+<rect x="866" y="205" width="5" height="101" rx="2.5" fill="#1F6E8C"/>
+        <text x="890" y="236" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" fill="#1F6E8C" text-anchor="start" letter-spacing="0.8" opacity="1">DELIVERY</text>
+        <text x="890" y="265" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">Azure DevOps · Git · GitLab · OpenShift ·</text>
+<text x="890" y="285" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#172033" text-anchor="start" letter-spacing="0" opacity="1">CI/CD · Jira · Scrum</text>
+      </g>
+
+
+</svg>

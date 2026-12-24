@@ -1,0 +1,180 @@
+{
+  "version": 2,
+  "profile": {
+    "username": "gitjhordy",
+    "displayName": "Luis",
+    "handle": "@gitjhordy",
+    "role": "QA Automation Engineer · Analista QA",
+    "tagline": "Convierto riesgos en pruebas repetibles, evidencia útil y entregas más confiables.",
+    "status": "building reliable test systems",
+    "email": "mamaniariasluishordy@gmail.com",
+    "linkedin": "https://linkedin.com/in/luis-jhordy-33bb31173",
+    "youtube": "https://youtube.com/@Jhordy_Code",
+    "github": "https://github.com/gitjhordy",
+    "bio": "QA Automation Engineer | Web, Mobile, API, Data & Performance Testing | Selenium · Cypress · Appium · JMeter · Postman",
+    "repositoryDescription": "QA Automation portfolio: test frameworks, API validation, performance testing, data quality and CI/CD practices."
+  },
+  "stack": [
+    {
+      "group": "Automation",
+      "items": ["Selenium", "Cypress", "Appium", "Cucumber", "Gherkin", "BDD", "TDD"]
+    },
+    {
+      "group": "API Testing",
+      "items": ["REST", "Postman", "Swagger", "SoapUI", "Bruno"]
+    },
+    {
+      "group": "Performance",
+      "items": ["JMeter", "K6", "Grafana", "Jaeger"]
+    },
+    {
+      "group": "Data & ETL",
+      "items": ["SQL Server", "PostgreSQL", "MongoDB", "Databricks", "Azure Data Factory", "OpenMetadata", "Power BI"]
+    },
+    {
+      "group": "Security QA",
+      "items": ["OWASP Top 10", "SAST", "DAST", "SonarQube"]
+    },
+    {
+      "group": "Delivery",
+      "items": ["Azure DevOps", "Git", "GitLab", "OpenShift", "CI/CD", "Jira", "Scrum"]
+    }
+  ],
+  "focusAreas": [
+    {
+      "area": "Web automation",
+      "detail": "Selenium · Cypress",
+      "status": "PUBLIC"
+    },
+    {
+      "area": "Application quality",
+      "detail": "42 automated checks",
+      "status": "PUBLIC"
+    },
+    {
+      "area": "API & backend",
+      "detail": "Postman · SoapUI · REST",
+      "status": "EXPERIENCE"
+    },
+    {
+      "area": "Mobile testing",
+      "detail": "Appium · Cucumber",
+      "status": "EXPERIENCE"
+    },
+    {
+      "area": "Data quality",
+      "detail": "SQL · ETL · Databricks",
+      "status": "EXPERIENCE"
+    },
+    {
+      "area": "Performance & security",
+      "detail": "JMeter · OWASP · SAST/DAST",
+      "status": "EXPERIENCE"
+    }
+  ],
+  "projects": [
+    {
+      "repository": "ticsys-actividades",
+      "title": "TicSys Actividades",
+      "badge": "DJANGO QUALITY SUITE",
+      "summary": "Sistema web con controles de autorización, seguridad, reportes y pruebas sobre reglas de negocio y aislamiento de datos.",
+      "role": "Quality engineering / test design",
+      "stack": ["Python", "Django", "Coverage", "Ruff", "pip-audit"],
+      "stackText": "Python · Django · Coverage · Ruff · pip-audit",
+      "evidence": ["42 automated tests", "6 coverage areas", "security checks"],
+      "testCount": 42,
+      "status": "Active · test suite included",
+      "url": "https://github.com/gitjhordy/ticsys-actividades",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gitjhordy/ticsys-actividades"
+        },
+        {
+          "label": "README",
+          "url": "https://github.com/gitjhordy/ticsys-actividades#readme"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "repository": "ecofuturo",
+      "title": "Selenium Login Lab",
+      "badge": "WEB TEST AUTOMATION",
+      "summary": "Login automatizado sobre OrangeHRM con escenarios positivo y negativo, Page Object Model, waits y evidencia ante fallos.",
+      "role": "Web test automation",
+      "stack": ["Java 17", "Selenium", "JUnit 5", "Maven", "Page Object Model"],
+      "stackText": "Java 17 · Selenium · JUnit 5 · Maven",
+      "evidence": ["2 JUnit scenarios", "positive & negative", "failure screenshots"],
+      "testCount": 2,
+      "status": "Lab · reproducible with Maven",
+      "url": "https://github.com/gitjhordy/ecofuturo",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gitjhordy/ecofuturo"
+        },
+        {
+          "label": "README",
+          "url": "https://github.com/gitjhordy/ecofuturo#readme"
+        }
+      ],
+      "verified": true
+    }
+  ],
+  "certifications": [
+    "ASTFC · 2024",
+    "Scrum Foundation SFPC · 2022",
+    "Cybersecurity Operations Diploma · UCB",
+    "ETL Data Testing · 2024",
+    "Ethical Hacking · 2024",
+    "Software Testing Fundamentals · 2022",
+    "Introduction to DevOps · 2022"
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "label": "professional profile",
+      "url": "https://linkedin.com/in/luis-jhordy-33bb31173"
+    },
+    {
+      "name": "GitHub",
+      "label": "@gitjhordy",
+      "url": "https://github.com/gitjhordy"
+    },
+    {
+      "name": "YouTube",
+      "label": "@Jhordy_Code",
+      "url": "https://youtube.com/@Jhordy_Code"
+    },
+    {
+      "name": "Email",
+      "label": "let's talk",
+      "url": "mailto:mamaniariasluishordy@gmail.com"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "background": "#07111F",
+      "surface": "#0D1B2A",
+      "surfaceAlt": "#11263A",
+      "primary": "#1F6E8C",
+      "cyan": "#22D3EE",
+      "green": "#22C55E",
+      "text": "#E6EDF3",
+      "muted": "#9FB3C8",
+      "border": "#24455F"
+    },
+    "light": {
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#EAF4F8",
+      "primary": "#1F6E8C",
+      "cyan": "#0E7490",
+      "green": "#147A3A",
+      "text": "#172033",
+      "muted": "#526173",
+      "border": "#B8CDD8"
+    }
+  }
+}

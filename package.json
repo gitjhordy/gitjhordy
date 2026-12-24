@@ -1,0 +1,18 @@
+{
+  "name": "gitjhordy-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generated QA Automation GitHub profile for gitjhordy",
+  "scripts": {
+    "fetch": "node profile/metrics.mjs --write",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "check:online": "node profile/check.mjs --online",
+    "test": "node --test profile/*.test.mjs",
+    "build": "npm run fetch && npm run render && npm run test && npm run check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

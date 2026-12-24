@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc" style="--phase:1.2s">
+  <title id="title">Recent public QA activity</title>
+  <desc id="desc">ae9c0ad ticsys-actividades: feat: sistema de registro de actividades. 3331c43 ecofuturo: Add OrangeHRM Selenium login tests. f40676a ecofuturo: Initial commit</desc>
+  <style>
+    text{font-variant-ligatures:none}
+    @media (prefers-reduced-motion:no-preference){
+      .rise{transform-box:fill-box;transform-origin:center;animation:rise 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-in-out calc(var(--delay,0s) - var(--phase)) infinite both}
+      .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 9s ease-out calc(var(--delay,0s) - var(--phase)) infinite both}
+    }
+    @keyframes rise{0%,88%,100%{opacity:.25;transform:translateY(5px)}5%,82%{opacity:1;transform:none}}
+    @keyframes pulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1)}}
+    @keyframes draw{0%,88%,100%{stroke-dashoffset:420}12%,82%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F6E8C"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="388" rx="22" fill="#0D1B2A" stroke="#24455F" stroke-width="2"/>
+
+    <rect x="38" y="36" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="45" y="36" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="52" y="36" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="38" y="43" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="52" y="43" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="38" y="50" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="45" y="50" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="52" y="50" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="59" y="50" width="6" height="6" rx="1" fill="#22C55E"/>
+<rect x="52" y="57" width="6" height="6" rx="1" fill="#22D3EE"/>
+<rect x="59" y="57" width="6" height="6" rx="1" fill="#22C55E"/>
+<text class="rise" x="82" y="61" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="27" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">Recent QA activity</text>
+<text x="1242" y="59" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#9FB3C8" text-anchor="end" letter-spacing="0" opacity="1">$ git log --verified</text>
+    <path d="M52 102 V234" stroke="#24455F" stroke-width="4"/>
+
+      <g class="rise" style="--delay:0.00s">
+        <rect x="42" y="102" width="20" height="20" rx="4" fill="#22D3EE"/>
+        <rect x="48" y="108" width="8" height="8" rx="1" fill="#0D1B2A"/>
+        <text x="84" y="118" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">ae9c0ad</text>
+        <text x="190" y="118" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">ticsys-actividades / main</text>
+        <text x="1238" y="118" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="end" letter-spacing="0" opacity="1">2026-12-19</text>
+        <text x="190" y="145" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">feat: sistema de registro de actividades</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.12s">
+        <rect x="42" y="168" width="20" height="20" rx="4" fill="#1F6E8C"/>
+        <rect x="48" y="174" width="8" height="8" rx="1" fill="#0D1B2A"/>
+        <text x="84" y="184" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">3331c43</text>
+        <text x="190" y="184" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">ecofuturo / main</text>
+        <text x="1238" y="184" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="end" letter-spacing="0" opacity="1">2026-11-18</text>
+        <text x="190" y="211" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Add OrangeHRM Selenium login tests</text>
+      </g>
+
+
+      <g class="rise" style="--delay:0.24s">
+        <rect x="42" y="234" width="20" height="20" rx="4" fill="#1F6E8C"/>
+        <rect x="48" y="240" width="8" height="8" rx="1" fill="#0D1B2A"/>
+        <text x="84" y="250" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="0" opacity="1">f40676a</text>
+        <text x="190" y="250" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="600" fill="#E6EDF3" text-anchor="start" letter-spacing="0" opacity="1">ecofuturo / main</text>
+        <text x="1238" y="250" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="end" letter-spacing="0" opacity="1">2026-11-18</text>
+        <text x="190" y="277" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Initial commit</text>
+      </g>
+
+
+
+</svg>
