@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="285" viewBox="0 0 1280 285" role="img" aria-labelledby="title desc" style="--phase:0s">
   <title id="title">GitHub contribution map and streaks</title>
-  <desc id="desc">11 public contributions, current streak 1 days, longest streak 1 days.</desc>
+  <desc id="desc">13 public contributions, current streak 0 days, longest streak 1 days.</desc>
   <style>
     text{font-variant-ligatures:none}
     @media (prefers-reduced-motion:no-preference){
@@ -217,18 +217,18 @@
 <rect x="467" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="467" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="467" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="467" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
+<rect x="467" y="205" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
 <rect x="484" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="484" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="484" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="484" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
+<rect x="484" y="154" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
 <rect x="484" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="484" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="484" y="205" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
+<rect x="484" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="501" y="154" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
+<rect x="501" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="501" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
@@ -361,14 +361,14 @@
 <rect x="824" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="824" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="824" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="824" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
+<rect x="824" y="154" width="13" height="13" rx="2.5" fill="#22C55E" stroke="#22C55E" opacity="1"/>
 <rect x="824" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="824" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="824" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="841" y="154" width="13" height="13" rx="2.5" fill="#22C55E" stroke="#22C55E" opacity="1"/>
+<rect x="841" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="841" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
@@ -391,21 +391,18 @@
 <rect x="892" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="892" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="892" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="892" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
+<rect x="892" y="188" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
 <rect x="892" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="909" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="909" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="909" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="909" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="909" y="171" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="909" y="188" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
+<rect x="909" y="171" width="13" height="13" rx="2.5" fill="#22C55E" stroke="#22C55E" opacity="1"/>
+<rect x="909" y="188" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="909" y="205" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="926" y="103" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
 <rect x="926" y="120" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="926" y="137" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="926" y="154" width="13" height="13" rx="2.5" fill="#11263A" stroke="#24455F" opacity="0.72"/>
-<rect x="926" y="171" width="13" height="13" rx="2.5" fill="#22D3EE" stroke="#22D3EE" opacity="1"/>
-    <text x="1030" y="108" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Current</text><text x="1218" y="108" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="24" font-weight="600" fill="#22C55E" text-anchor="end" letter-spacing="0" opacity="1">1d</text>
+    <text x="1030" y="108" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Current</text><text x="1218" y="108" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="24" font-weight="600" fill="#22C55E" text-anchor="end" letter-spacing="0" opacity="1">0d</text>
 <text x="1030" y="163" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Longest</text><text x="1218" y="163" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="24" font-weight="600" fill="#22D3EE" text-anchor="end" letter-spacing="0" opacity="1">1d</text>
 <text x="1030" y="218" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Active days</text><text x="1218" y="218" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="24" font-weight="600" fill="#22D3EE" text-anchor="end" letter-spacing="0" opacity="1">5</text>
     <text x="42" y="255" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" fill="#9FB3C8" text-anchor="start" letter-spacing="0" opacity="1">Less</text>
